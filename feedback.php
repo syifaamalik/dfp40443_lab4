@@ -1,12 +1,12 @@
 <?php
 require_once __DIR__ . '/security.php';
 
-$errors = [];
-$success = false;
-$name = trim((string) filter_input(INPUT_POST, 'name'));
-$rawEmail = trim($_POST['email'] ?? '');
-$email = filter_var($rawEmail, FILTER_VALIDATE_EMAIL);
-$rating = filter_input(INPUT_POST, 'rating', FILTER_VALIDATE_INT, 
+    $errors = [];
+    $success = false;
+    $name = trim((string) filter_input(INPUT_POST, 'name'));
+    $rawEmail = trim($_POST['email'] ?? '');
+    $email = filter_var($rawEmail, FILTER_VALIDATE_EMAIL);
+    $rating = filter_input(INPUT_POST, 'rating', FILTER_VALIDATE_INT, 
             ['options' => ['min_range' => 1, 'max_range' => 5],
 ]);
 
