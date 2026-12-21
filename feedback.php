@@ -47,6 +47,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             <?php foreach ($errors as $error): ?>     
                 <p style="color: red">
                     <?= escape($error) ?>
+                    
                 </p>     
                 <?php endforeach; ?>     
                 <form method="post">         
