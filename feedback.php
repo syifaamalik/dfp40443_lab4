@@ -38,7 +38,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
  $success = $errors === [];
 
 }
-
+/**
+ * Papar teks dengan selamat | Display text safely
+ */
 ?>
 <!DOCTYPE html>
     <html lang="ms">
